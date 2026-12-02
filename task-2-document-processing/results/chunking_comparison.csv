@@ -1,0 +1,5 @@
+chunk_size_words,fixed_word_chunks,sentence_chunks,recursive_chunks
+128,23,20,36
+256,11,10,16
+512,5,5,8
+1024,3,3,4

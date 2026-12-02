@@ -1,0 +1,17 @@
+sentence-transformers
+numpy
+scikit-learn
+matplotlib
+pandas
+faiss-cpu
+qdrant-client
+pymupdf
+python-docx
+langchain-text-splitters
+fastapi
+uvicorn
+pydantic
+python-multipart
+requests
+pytest
+httpx

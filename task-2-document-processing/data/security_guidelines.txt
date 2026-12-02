@@ -1,0 +1,15 @@
+Password Security
+Employees must use strong passwords and never share account credentials.
+Multi-factor authentication must be enabled for company systems.
+Passwords should be changed immediately if an account may be compromised.
+
+Data Protection
+Confidential company information must only be shared with authorized users.
+Sensitive files must be encrypted during storage and transmission.
+Employees must report suspected security incidents to the security team.
+
+Network Security
+Company devices must use approved security software and firewall settings.
+Unknown email attachments and suspicious links must not be opened.
+Security updates should be installed as soon as they are approved.
+
