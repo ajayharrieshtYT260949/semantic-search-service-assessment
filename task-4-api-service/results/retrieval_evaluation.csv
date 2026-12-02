@@ -1,0 +1,31 @@
+query,expected_source,expected_page,relevant_rank,hit_at_1,hit_at_3,hit_at_5,reciprocal_rank,configuration
+Java and Python software development practices,engineering_handbook.pdf,1,1,1,1,1,1.0,baseline
+Monitoring CPU memory and application reliability,engineering_handbook.pdf,2,1,1,1,1,1.0,baseline
+Deployment pipeline testing and rollback procedures,engineering_handbook.pdf,3,1,1,1,1,1.0,baseline
+Employee expense claims and reimbursement,finance_policy.pdf,1,1,1,1,1,1.0,baseline
+Invoice processing and payment requirements,finance_policy.pdf,2,1,1,1,1,1.0,baseline
+Annual department budgets and approvals,finance_policy.pdf,3,1,1,1,1,1.0,baseline
+Employee health insurance and benefits,hr_policy.docx,1,1,1,1,1,1.0,baseline
+Annual paid leave and employee leave policy,hr_policy.docx,1,1,1,1,1,1.0,baseline
+Hiring and recruitment procedures,hr_policy.docx,1,1,1,1,1,1.0,baseline
+Customer complaints and support response,operations_manual.pdf,1,1,1,1,1,1.0,baseline
+Service availability and uptime,operations_manual.pdf,2,1,1,1,1,1.0,baseline
+Backup schedules and data restoration,operations_manual.pdf,3,1,1,1,1,1.0,baseline
+Password complexity and account security,security_guidelines.txt,1,1,1,1,1,1.0,baseline
+Protecting confidential information and personal data,security_guidelines.txt,1,1,1,1,1,1.0,baseline
+Network security and access control,security_guidelines.txt,1,1,1,1,1,1.0,baseline
+Java and Python software development practices,engineering_handbook.pdf,1,1,1,1,1,1.0,minimum_score_0.15
+Monitoring CPU memory and application reliability,engineering_handbook.pdf,2,1,1,1,1,1.0,minimum_score_0.15
+Deployment pipeline testing and rollback procedures,engineering_handbook.pdf,3,1,1,1,1,1.0,minimum_score_0.15
+Employee expense claims and reimbursement,finance_policy.pdf,1,1,1,1,1,1.0,minimum_score_0.15
+Invoice processing and payment requirements,finance_policy.pdf,2,1,1,1,1,1.0,minimum_score_0.15
+Annual department budgets and approvals,finance_policy.pdf,3,1,1,1,1,1.0,minimum_score_0.15
+Employee health insurance and benefits,hr_policy.docx,1,1,1,1,1,1.0,minimum_score_0.15
+Annual paid leave and employee leave policy,hr_policy.docx,1,1,1,1,1,1.0,minimum_score_0.15
+Hiring and recruitment procedures,hr_policy.docx,1,1,1,1,1,1.0,minimum_score_0.15
+Customer complaints and support response,operations_manual.pdf,1,1,1,1,1,1.0,minimum_score_0.15
+Service availability and uptime,operations_manual.pdf,2,1,1,1,1,1.0,minimum_score_0.15
+Backup schedules and data restoration,operations_manual.pdf,3,1,1,1,1,1.0,minimum_score_0.15
+Password complexity and account security,security_guidelines.txt,1,1,1,1,1,1.0,minimum_score_0.15
+Protecting confidential information and personal data,security_guidelines.txt,1,1,1,1,1,1.0,minimum_score_0.15
+Network security and access control,security_guidelines.txt,1,1,1,1,1,1.0,minimum_score_0.15

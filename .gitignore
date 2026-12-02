@@ -1,0 +1,7 @@
+﻿.venv/
+__pycache__/
+.pytest_cache/
+*.py[cod]
+.env
+qdrant_storage/
+task-3-vector-databases/qdrant_storage/
